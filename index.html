@@ -80,12 +80,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:16px;font-size
 </footer>
 <script>
 // แก้ตรงนี้เมื่อออกเวอร์ชันใหม่: id คือรหัสไฟล์ใน Google Drive, mb คือขนาดไฟล์
-const VERSION = '1.49.0';
+const VERSION = '1.50.0';
 const FILES = {
-  win: { id: '1sM-8yNcaFbUmQ7qrRzMf58CgRsSig8WB', mb: 352 },
-  arm: { id: '11rskLDxydZDvgHyoGrNmQ2YZOGGfEeen', mb: 324 },
-  x64: { id: '1-eavOGCxpEaNge9ydUZ7P4vuOYThJsIT', mb: 330 },
-  apk: { id: '1Gktuwn4vBuWAUOOpntkT_9DL_hQbatVP', mb: 206 }
+  win: { id: '1zoHQJr3fIgvjUiqmE81_9VUGDGWsFJjT', mb: 352 },
+  arm: { id: '1YY44RMWxig57c9qXni8Bwf6648M-2u6_', mb: 324 },
+  x64: { id: '1JQXdKa_VKFgmBudq6-9AJeHpl4i_wyKO', mb: 330 },
+  apk: { id: '11K4mREtI8GnRjbiAgU23BI4nQlI-p5-y', mb: 206 }
 };
 const $ = i => document.getElementById(i), link = k => 'https://drive.usercontent.google.com/download?id=' + FILES[k].id + '&export=download&confirm=t';
 const size = (a, k) => { const s = document.createElement('small'); s.textContent = FILES[k].mb + ' MB'; a.append(s) };
